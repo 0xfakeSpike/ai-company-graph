@@ -1,0 +1,1459 @@
+[
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "nameZh": "英伟达",
+    "ticker": "NVDA",
+    "layer": "L0",
+    "subNiche": "GPU 与加速芯片",
+    "region": "US",
+    "country": "美国",
+    "hq": "Santa Clara, CA",
+    "founded": 1993,
+    "stage": "科技巨头",
+    "model": "硬件/半导体",
+    "website": "https://www.nvidia.com",
+    "positioning": "全球 AI 训练与推理算力的绝对标准制定者，以 GPU + CUDA + 网络互联构成全栈壁垒。",
+    "moat": "CUDA 软件生态、NVLink 高速互联与一年一代的架构迭代速度。",
+    "products": [
+      "Blackwell B200",
+      "H100 / H200",
+      "CUDA",
+      "NVLink / Spectrum-X"
+    ],
+    "tags": [
+      "GPU",
+      "CUDA",
+      "数据中心",
+      "AI 芯片"
+    ],
+    "monogram": "NV",
+    "brandColor": "#76b900"
+  },
+  {
+    "id": "tsmc",
+    "name": "TSMC",
+    "nameZh": "台积电",
+    "ticker": "TSM",
+    "layer": "L0",
+    "subNiche": "晶圆代工与光刻",
+    "region": "APAC",
+    "country": "中国台湾",
+    "hq": "Hsinchu",
+    "founded": 1987,
+    "stage": "上市龙头",
+    "model": "硬件/半导体",
+    "website": "https://www.tsmc.com",
+    "positioning": "全球先进制程与 CoWoS 先进封装的唯一核心代工枢纽，几乎所有顶级 AI 芯片都依赖其产能。",
+    "moat": "3nm/2nm 先进制程良率与 CoWoS 封装产能的绝对垄断。",
+    "products": [
+      "N3 / N2 先进制程",
+      "CoWoS 封装",
+      "SoIC"
+    ],
+    "tags": [
+      "晶圆代工",
+      "先进封装",
+      "供应链咽喉"
+    ],
+    "monogram": "TS",
+    "brandColor": "#d97706"
+  },
+  {
+    "id": "asml",
+    "name": "ASML",
+    "nameZh": "阿斯麦",
+    "ticker": "ASML",
+    "layer": "L0",
+    "subNiche": "晶圆代工与光刻",
+    "region": "EU",
+    "country": "荷兰",
+    "hq": "Veldhoven",
+    "founded": 1984,
+    "stage": "上市龙头",
+    "model": "硬件/半导体",
+    "website": "https://www.asml.com",
+    "positioning": "全球唯一 EUV 极紫外光刻机制造商，处于 AI 物理算力供应链的最上游源头。",
+    "moat": "极紫外光学系统与全球顶级精密供应链独占。",
+    "products": [
+      "High-NA EUV",
+      "NXE EUV",
+      "DUV 光刻机"
+    ],
+    "tags": [
+      "光刻机",
+      "EUV",
+      "半导体设备"
+    ],
+    "monogram": "AS",
+    "brandColor": "#2563eb"
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "nameZh": "超威半导体",
+    "ticker": "AMD",
+    "layer": "L0",
+    "subNiche": "GPU 与加速芯片",
+    "region": "US",
+    "country": "美国",
+    "hq": "Santa Clara, CA",
+    "founded": 1969,
+    "stage": "上市龙头",
+    "model": "硬件/半导体",
+    "website": "https://www.amd.com",
+    "positioning": "NVIDIA 最主要的通用数据中心 GPU 替代方案提供者，主打大显存与高性价比推理。",
+    "moat": "Chiplet 封装能力、大容量 HBM 配置与 ROCm 开源软件栈追赶。",
+    "products": [
+      "Instinct MI300X / MI325X",
+      "EPYC CPU",
+      "ROCm"
+    ],
+    "tags": [
+      "GPU",
+      "Chiplet",
+      "ROCm"
+    ],
+    "monogram": "AM",
+    "brandColor": "#ef4444"
+  },
+  {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "nameZh": "博通",
+    "ticker": "AVGO",
+    "layer": "L0",
+    "subNiche": "定制 ASIC 与网络",
+    "region": "US",
+    "country": "美国",
+    "hq": "Palo Alto, CA",
+    "founded": 1961,
+    "stage": "上市龙头",
+    "model": "硬件/半导体",
+    "website": "https://www.broadcom.com",
+    "positioning": "云计算巨头自研 AI 定制芯片 (ASIC) 与高速以太网交换芯片的核心合作伙伴。",
+    "moat": "SerDes 高速互联 IP、定制 XPU 设计能力与以太网交换芯片市占率。",
+    "products": [
+      "Custom AI ASIC (XPU)",
+      "Tomahawk 5",
+      "Jericho3"
+    ],
+    "tags": [
+      "ASIC",
+      "高速网络",
+      "TPU 合作"
+    ],
+    "monogram": "AV",
+    "brandColor": "#dc2626"
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "layer": "L0",
+    "subNiche": "新型推理架构",
+    "region": "US",
+    "country": "美国",
+    "hq": "Mountain View, CA",
+    "founded": 2016,
+    "stage": "独角兽",
+    "model": "硬件/半导体",
+    "website": "https://groq.com",
+    "positioning": "专注于极低延迟确定性推理的 LPU 芯片创企，大幅提升大模型每秒输出 Token 数。",
+    "moat": "自研 LPU (Language Processing Unit) 与片上 SRAM 架构。",
+    "products": [
+      "LPU 推理芯片",
+      "GroqCloud API"
+    ],
+    "tags": [
+      "推理加速",
+      "LPU",
+      "低延迟"
+    ],
+    "monogram": "GQ",
+    "brandColor": "#f59e0b"
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "layer": "L0",
+    "subNiche": "新型推理架构",
+    "region": "US",
+    "country": "美国",
+    "hq": "Sunnyvale, CA",
+    "founded": 2016,
+    "stage": "独角兽",
+    "model": "硬件/半导体",
+    "website": "https://www.cerebras.net",
+    "positioning": "以晶圆级超大芯片 (WSE) 突破传统多卡通信瓶颈的超算与极速推理厂商。",
+    "moat": "全球最大晶圆级芯片封装与专用编译调度技术。",
+    "products": [
+      "WSE-3",
+      "CS-3 超算系统",
+      "Cerebras Inference"
+    ],
+    "tags": [
+      "晶圆级芯片",
+      "超算",
+      "极速推理"
+    ],
+    "monogram": "CB",
+    "brandColor": "#ea580c"
+  },
+  {
+    "id": "cambricon",
+    "name": "Cambricon",
+    "nameZh": "寒武纪",
+    "ticker": "688256.SH",
+    "layer": "L0",
+    "subNiche": "GPU 与加速芯片",
+    "region": "CN",
+    "country": "中国",
+    "hq": "北京",
+    "founded": 2016,
+    "stage": "上市龙头",
+    "model": "硬件/半导体",
+    "website": "https://www.cambricon.com",
+    "positioning": "中国本土云端 AI 智能芯片代表企业，承接国产智算中心与大模型训推替代需求。",
+    "moat": "思元系列架构积累与本土软硬件生态适配。",
+    "products": [
+      "思元 MLU590",
+      "MLU370",
+      "Neuware"
+    ],
+    "tags": [
+      "国产算力",
+      "AI 芯片",
+      "智算中心"
+    ],
+    "monogram": "寒",
+    "brandColor": "#0284c7"
+  },
+  {
+    "id": "huawei-ascend",
+    "name": "Huawei Ascend",
+    "nameZh": "华为昇腾",
+    "layer": "L0",
+    "subNiche": "GPU 与加速芯片",
+    "region": "CN",
+    "country": "中国",
+    "hq": "深圳",
+    "founded": 2018,
+    "stage": "科技巨头",
+    "model": "硬件/半导体",
+    "website": "https://www.hiascend.com",
+    "positioning": "中国最具完整生态闭环的 AI 算力底座，提供从芯片、超节点集群到 CANN/MindSpore 软件栈。",
+    "moat": "芯片 + 集群互联 + 通信 + 操作系统的端到端自主可控生态。",
+    "products": [
+      "Ascend 910B / 910C",
+      "CloudMatrix 384",
+      "CANN",
+      "MindSpore"
+    ],
+    "tags": [
+      "国产算力",
+      "NPU",
+      "超节点"
+    ],
+    "monogram": "昇",
+    "brandColor": "#dc2626"
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "nameZh": "亚马逊云科技",
+    "ticker": "AMZN",
+    "layer": "L1",
+    "subNiche": "超大规模云巨头",
+    "region": "US",
+    "country": "美国",
+    "hq": "Seattle, WA",
+    "founded": 2006,
+    "stage": "科技巨头",
+    "model": "云与算力租赁",
+    "website": "https://aws.amazon.com",
+    "positioning": "全球公有云市占率第一的基础设施巨头，通过 Bedrock 聚合多模型生态并自研 Trainium 芯片。",
+    "moat": "企业级云客户基数、全栈服务广度与自研 Trainium/Inferentia 降本能力。",
+    "products": [
+      "Amazon Bedrock",
+      "Trainium2",
+      "SageMaker",
+      "EC2 P5"
+    ],
+    "tags": [
+      "公有云",
+      "自研芯片",
+      "模型平台"
+    ],
+    "monogram": "AW",
+    "brandColor": "#f59e0b"
+  },
+  {
+    "id": "azure",
+    "name": "Microsoft Azure",
+    "nameZh": "微软 Azure",
+    "ticker": "MSFT",
+    "layer": "L1",
+    "subNiche": "超大规模云巨头",
+    "region": "US",
+    "country": "美国",
+    "hq": "Redmond, WA",
+    "founded": 2010,
+    "stage": "科技巨头",
+    "model": "云与算力租赁",
+    "website": "https://azure.microsoft.com",
+    "positioning": "凭借与 OpenAI 的深度绑定，成为企业级生成式 AI 部署与 Copilot 生态的首选云平台。",
+    "moat": "OpenAI 独家云合作、Microsoft 365 企业级分发渠道与全球数据中心。",
+    "products": [
+      "Azure OpenAI Service",
+      "Azure AI Foundry",
+      "Maia 100"
+    ],
+    "tags": [
+      "公有云",
+      "企业 AI",
+      "Copilot"
+    ],
+    "monogram": "AZ",
+    "brandColor": "#0078d4"
+  },
+  {
+    "id": "gcp",
+    "name": "Google Cloud",
+    "nameZh": "谷歌云",
+    "ticker": "GOOGL",
+    "layer": "L1",
+    "subNiche": "超大规模云巨头",
+    "region": "US",
+    "country": "美国",
+    "hq": "Mountain View, CA",
+    "founded": 2008,
+    "stage": "科技巨头",
+    "model": "云与算力租赁",
+    "website": "https://cloud.google.com",
+    "positioning": "唯一同时拥有自研顶级 TPU 芯片集群、全球光纤网络与顶尖模型研发体系的垂直整合云厂。",
+    "moat": "TPU 算力效率与成本优势、Vertex AI 平台及原生 AI 创业公司聚集。",
+    "products": [
+      "Cloud TPU v5p / Trillium",
+      "Vertex AI",
+      "GKE"
+    ],
+    "tags": [
+      "TPU",
+      "公有云",
+      "垂直整合"
+    ],
+    "monogram": "GC",
+    "brandColor": "#4285f4"
+  },
+  {
+    "id": "coreweave",
+    "name": "CoreWeave",
+    "ticker": "CRWV",
+    "layer": "L1",
+    "subNiche": "AI 专有算力云",
+    "region": "US",
+    "country": "美国",
+    "hq": "Livingston, NJ",
+    "founded": 2017,
+    "stage": "上市龙头",
+    "model": "云与算力租赁",
+    "website": "https://www.coreweave.com",
+    "positioning": "全球最具代表性的 NeoCloud 专有 GPU 算力云，深度服务头部大模型训练与推理集群。",
+    "moat": "NVIDIA 优先配额与投资背书、裸金属级 Kubernetes 集群调度效率。",
+    "products": [
+      "GPU 裸金属集群",
+      "InfiniBand 网络",
+      "Managed Kubernetes"
+    ],
+    "tags": [
+      "NeoCloud",
+      "GPU 租赁",
+      "算力集群"
+    ],
+    "monogram": "CW",
+    "brandColor": "#0ea5e9"
+  },
+  {
+    "id": "alibaba-cloud",
+    "name": "Alibaba Cloud",
+    "nameZh": "阿里云",
+    "ticker": "BABA",
+    "layer": "L1",
+    "subNiche": "超大规模云巨头",
+    "region": "CN",
+    "country": "中国",
+    "hq": "杭州",
+    "founded": 2009,
+    "stage": "科技巨头",
+    "model": "云与算力租赁",
+    "website": "https://www.alibabacloud.com",
+    "positioning": "中国及亚太领先的云计算与 AI 基础设施底座，通过“百炼”和魔搭社区连接模型与应用。",
+    "moat": "国内最大云基础设施规模、Qwen 开源生态与企业级 SaaS 覆盖。",
+    "products": [
+      "灵骏智算",
+      "百炼平台",
+      "ModelScope 魔搭"
+    ],
+    "tags": [
+      "公有云",
+      "智算集群",
+      "开源社区"
+    ],
+    "monogram": "云",
+    "brandColor": "#ff6a00"
+  },
+  {
+    "id": "volcano-engine",
+    "name": "Volcano Engine",
+    "nameZh": "火山引擎",
+    "layer": "L1",
+    "subNiche": "超大规模云巨头",
+    "region": "CN",
+    "country": "中国",
+    "hq": "北京",
+    "founded": 2020,
+    "stage": "科技巨头",
+    "model": "云与算力租赁",
+    "website": "https://www.volcengine.com",
+    "positioning": "字节跳动旗下云服务与大模型平台，以极致性价比的豆包模型 API 与高并发推理架构抢占市场。",
+    "moat": "字节内部海量并发验证的推理工程能力与极强价格竞争力。",
+    "products": [
+      "火山方舟",
+      "豆包大模型 API",
+      "扣子 Coze"
+    ],
+    "tags": [
+      "推理引擎",
+      "API 平台",
+      "高性价比"
+    ],
+    "monogram": "火",
+    "brandColor": "#3b82f6"
+  },
+  {
+    "id": "together-ai",
+    "name": "Together AI",
+    "layer": "L1",
+    "subNiche": "高速推理服务",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2022,
+    "stage": "独角兽",
+    "model": "云与算力租赁",
+    "website": "https://www.together.ai",
+    "positioning": "面向开发者的开源大模型高速推理与微调云平台，以 FlashAttention 等系统优化著称。",
+    "moat": "顶尖学术背景的推理加速引擎与极速开源模型上线能力。",
+    "products": [
+      "Together Inference",
+      "Fine-tuning API",
+      "GPU Clusters"
+    ],
+    "tags": [
+      "推理云",
+      "开源模型",
+      "FlashAttention"
+    ],
+    "monogram": "TG",
+    "brandColor": "#0284c7"
+  },
+  {
+    "id": "modal",
+    "name": "Modal",
+    "layer": "L1",
+    "subNiche": "高速推理服务",
+    "region": "US",
+    "country": "美国",
+    "hq": "New York, NY",
+    "founded": 2021,
+    "stage": "成长期",
+    "model": "云与算力租赁",
+    "website": "https://modal.com",
+    "positioning": "主打 Serverless GPU 的开发者原生算力平台，让 Python 工程师秒级冷启动与弹性扩缩容。",
+    "moat": "自研容器运行时与极致的开发者体验 (DX)。",
+    "products": [
+      "Serverless GPU",
+      "Modal Sandboxes",
+      "Batch Inference"
+    ],
+    "tags": [
+      "Serverless",
+      "开发者体验",
+      "弹性算力"
+    ],
+    "monogram": "MD",
+    "brandColor": "#22c55e"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "layer": "L2",
+    "subNiche": "前沿闭源通用模型",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2015,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://openai.com",
+    "positioning": "生成式 AI 浪潮的引领者，同时横跨前沿基础模型与全球最大 AI 消费级入口 ChatGPT。",
+    "moat": "品牌心智、数亿周活用户数据飞轮、推理与多模态前沿研究实力。",
+    "products": [
+      "GPT / o 系列",
+      "ChatGPT",
+      "Sora",
+      "Codex / API"
+    ],
+    "tags": [
+      "LLM",
+      "推理模型",
+      "多模态",
+      "AGI"
+    ],
+    "monogram": "OA",
+    "brandColor": "#10a37f"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "layer": "L2",
+    "subNiche": "前沿闭源通用模型",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2021,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://www.anthropic.com",
+    "positioning": "聚焦 AI 安全对齐与高质量代码/长文本推理的顶尖模型实验室，企业级开发生态极强。",
+    "moat": "Claude 在代码工程与复杂指令遵循上的口碑、MCP 生态标准与安全性信任。",
+    "products": [
+      "Claude 系列",
+      "Claude Code",
+      "MCP 协议"
+    ],
+    "tags": [
+      "LLM",
+      "AI 安全",
+      "编程能力",
+      "MCP"
+    ],
+    "monogram": "AN",
+    "brandColor": "#d97757"
+  },
+  {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "ticker": "GOOGL",
+    "layer": "L2",
+    "subNiche": "前沿闭源通用模型",
+    "region": "US",
+    "country": "美国/英国",
+    "hq": "London / Mountain View",
+    "founded": 2010,
+    "stage": "科技巨头",
+    "model": "闭源模型",
+    "website": "https://deepmind.google",
+    "positioning": "兼具通用多模态模型 Gemini 与科学发现 AI (AlphaFold) 的全球最深厚 AI 研究机构。",
+    "moat": "自研 TPU 全栈算力支撑、超长上下文多模态架构与顶尖科研人才密度。",
+    "products": [
+      "Gemini 系列",
+      "Veo",
+      "AlphaFold",
+      "NotebookLM"
+    ],
+    "tags": [
+      "多模态",
+      "AI4Science",
+      "长上下文"
+    ],
+    "monogram": "DM",
+    "brandColor": "#4f46e5"
+  },
+  {
+    "id": "meta-ai",
+    "name": "Meta AI",
+    "ticker": "META",
+    "layer": "L2",
+    "subNiche": "开源权重模型",
+    "region": "US",
+    "country": "美国",
+    "hq": "Menlo Park, CA",
+    "founded": 2013,
+    "stage": "科技巨头",
+    "model": "开源模型",
+    "website": "https://ai.meta.com",
+    "positioning": "以开源权重 Llama 生态构建全球开发者底座，反向削弱竞争对手闭源模型溢价并反哺社交产品。",
+    "moat": "全球最大开源权重生态影响力、海量 GPU 储备与数十亿社交产品分发场景。",
+    "products": [
+      "Llama 系列",
+      "Meta AI Assistant",
+      "Segment Anything"
+    ],
+    "tags": [
+      "开源权重",
+      "Llama",
+      "社交分发"
+    ],
+    "isOpenSource": true,
+    "monogram": "MA",
+    "brandColor": "#0668e1"
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "layer": "L2",
+    "subNiche": "前沿闭源通用模型",
+    "region": "US",
+    "country": "美国",
+    "hq": "Austin / Bay Area",
+    "founded": 2023,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://x.ai",
+    "positioning": "以极速扩建超大规模算力集群与实时 X 平台数据接入为核心优势的前沿模型挑战者。",
+    "moat": "Colossus 万卡/十万卡级集群工程速度与 X 实时信息流数据。",
+    "products": [
+      "Grok 系列",
+      "Colossus 集群"
+    ],
+    "tags": [
+      "实时数据",
+      "超算集群",
+      "LLM"
+    ],
+    "monogram": "xA",
+    "brandColor": "#64748b"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "nameZh": "深度求索",
+    "layer": "L2",
+    "subNiche": "开源权重模型",
+    "region": "CN",
+    "country": "中国",
+    "hq": "杭州",
+    "founded": 2023,
+    "stage": "成长期",
+    "model": "开源模型",
+    "website": "https://www.deepseek.com",
+    "positioning": "以极高训练效率、MoE 架构创新与完全开源推理模型震动全球 AI 格局的技术黑马。",
+    "moat": "底层系统工程优化、MLA/GRPO 等算法突破与极低推理成本。",
+    "products": [
+      "DeepSeek-V3",
+      "DeepSeek-R1",
+      "DeepSeek Coder"
+    ],
+    "tags": [
+      "开源模型",
+      "推理模型",
+      "MoE",
+      "极致效率"
+    ],
+    "isOpenSource": true,
+    "monogram": "DS",
+    "brandColor": "#4d6bfe"
+  },
+  {
+    "id": "qwen",
+    "name": "Qwen (Alibaba)",
+    "nameZh": "通义千问",
+    "ticker": "BABA",
+    "layer": "L2",
+    "subNiche": "开源权重模型",
+    "region": "CN",
+    "country": "中国",
+    "hq": "杭州",
+    "founded": 2023,
+    "stage": "科技巨头",
+    "model": "开源模型",
+    "website": "https://qwenlm.github.io",
+    "positioning": "全球下载量与衍生模型数领先的开源模型家族，覆盖从端侧小参数到旗舰全尺寸多模态。",
+    "moat": "全尺寸开源矩阵、强大的中英文与代码能力以及阿里云商业化闭环。",
+    "products": [
+      "Qwen2.5 / Qwen3",
+      "QwQ",
+      "Qwen-VL",
+      "Qwen-Coder"
+    ],
+    "tags": [
+      "开源模型",
+      "全尺寸",
+      "多模态"
+    ],
+    "isOpenSource": true,
+    "monogram": "千",
+    "brandColor": "#615ced"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral AI",
+    "layer": "L2",
+    "subNiche": "开源权重模型",
+    "region": "EU",
+    "country": "法国",
+    "hq": "Paris",
+    "founded": 2023,
+    "stage": "独角兽",
+    "model": "开源模型",
+    "website": "https://mistral.ai",
+    "positioning": "欧洲最具代表性的主权 AI 与高效开源模型厂商，深耕欧洲企业级私有化部署市场。",
+    "moat": "欧洲数据合规与主权 AI 定位、高效端侧与企业定制模型能力。",
+    "products": [
+      "Mistral Large",
+      "Mixtral",
+      "Codestral",
+      "Le Chat"
+    ],
+    "tags": [
+      "欧洲 AI",
+      "开源模型",
+      "主权合规"
+    ],
+    "isOpenSource": true,
+    "monogram": "MI",
+    "brandColor": "#fa520f"
+  },
+  {
+    "id": "zhipu",
+    "name": "Zhipu AI",
+    "nameZh": "智谱 AI",
+    "layer": "L2",
+    "subNiche": "前沿闭源通用模型",
+    "region": "CN",
+    "country": "中国",
+    "hq": "北京",
+    "founded": 2019,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://www.zhipuai.cn",
+    "positioning": "源自清华 KEG 实验室的全栈大模型厂商，同时布局通用基座、多模态与 Agent 生态。",
+    "moat": "深厚学术研发底蕴、政企私有化落地经验与 GLM 开源社区。",
+    "products": [
+      "GLM-4 系列",
+      "清言",
+      "AutoGLM",
+      "CogVideoX"
+    ],
+    "tags": [
+      "GLM",
+      "政企落地",
+      "Agent"
+    ],
+    "isOpenSource": true,
+    "monogram": "智",
+    "brandColor": "#2563eb"
+  },
+  {
+    "id": "moonshot",
+    "name": "Moonshot AI",
+    "nameZh": "月之暗面",
+    "layer": "L2",
+    "subNiche": "前沿闭源通用模型",
+    "region": "CN",
+    "country": "中国",
+    "hq": "北京",
+    "founded": 2023,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://www.moonshot.cn",
+    "positioning": "以超长无损上下文能力出圈的中国头部大模型独角兽，兼顾开源推理探索与 Kimi 产品矩阵。",
+    "moat": "长文本架构工程积累与 Kimi 品牌的高黏性知识用户群。",
+    "products": [
+      "Kimi 智能助手",
+      "Kimi k1.5",
+      "Moonshot API"
+    ],
+    "tags": [
+      "长上下文",
+      "推理模型",
+      "消费入口"
+    ],
+    "monogram": "月",
+    "brandColor": "#334155"
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "nameZh": "稀宇科技",
+    "layer": "L2",
+    "subNiche": "多模态与音频视频",
+    "region": "CN",
+    "country": "中国",
+    "hq": "上海",
+    "founded": 2021,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://www.minimaxi.com",
+    "positioning": "中国最早同步布局文本、语音、视频多模态大模型并成功实现海内外产品商业化的代表企业。",
+    "moat": "全模态技术栈（海螺视频、语音合成）与全球化 C 端产品变现能力。",
+    "products": [
+      "海螺 AI (Hailuo)",
+      "MiniMax-Text-01",
+      "Talkie / 星野"
+    ],
+    "tags": [
+      "多模态",
+      "视频生成",
+      "出海"
+    ],
+    "monogram": "MM",
+    "brandColor": "#f43f5e"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "layer": "L2",
+    "subNiche": "多模态与音频视频",
+    "region": "US",
+    "country": "美国",
+    "hq": "New York, NY",
+    "founded": 2018,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://runwayml.com",
+    "positioning": "AI 视频生成与可控世界模型的开创者，深度服务影视特效、广告创意与专业视频制作流程。",
+    "moat": "专业创作者工作流控制力（镜头、运镜、笔刷）与影视行业合作。",
+    "products": [
+      "Gen-3 / Gen-4 Alpha",
+      "Act-One"
+    ],
+    "tags": [
+      "视频生成",
+      "世界模型",
+      "影视创意"
+    ],
+    "monogram": "RW",
+    "brandColor": "#14b8a6"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "layer": "L2",
+    "subNiche": "多模态与音频视频",
+    "region": "EU",
+    "country": "英国/美国",
+    "hq": "London / New York",
+    "founded": 2022,
+    "stage": "独角兽",
+    "model": "闭源模型",
+    "website": "https://elevenlabs.io",
+    "positioning": "全球领先的 AI 语音合成、声音克隆与实时对话语音基础设施厂商。",
+    "moat": "极高自然度的多语言情感语音表现与开发者 API 生态渗透。",
+    "products": [
+      "ElevenLabs TTS",
+      "Conversational AI",
+      "Voice Cloning"
+    ],
+    "tags": [
+      "语音合成",
+      "音频 AI",
+      "开发者 API"
+    ],
+    "monogram": "11",
+    "brandColor": "#a855f7"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "layer": "L3",
+    "subNiche": "开源与模型托管",
+    "region": "US",
+    "country": "美国/法国",
+    "hq": "New York / Paris",
+    "founded": 2016,
+    "stage": "独角兽",
+    "model": "开发平台/Infra",
+    "website": "https://huggingface.co",
+    "positioning": "AI 时代的 GitHub，汇聚全球开源模型权重、数据集、评估榜单与推理工具库的核心枢纽。",
+    "moat": "双边开发者网络效应与 Transformers / Diffusers 等事实标准开源库。",
+    "products": [
+      "Model Hub",
+      "Transformers",
+      "Datasets",
+      "Spaces"
+    ],
+    "tags": [
+      "开源社区",
+      "模型托管",
+      "开发者枢纽"
+    ],
+    "isOpenSource": true,
+    "monogram": "HF",
+    "brandColor": "#eab308"
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "layer": "L3",
+    "subNiche": "数据与湖仓平台",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2013,
+    "stage": "独角兽",
+    "model": "开发平台/Infra",
+    "website": "https://www.databricks.com",
+    "positioning": "企业级数据湖仓与生成式 AI 研发平台巨头，帮助企业用自有私有数据训练、微调与治理模型。",
+    "moat": "Apache Spark / Delta Lake / Unity Catalog 的企业数据治理底座。",
+    "products": [
+      "Data Intelligence Platform",
+      "Mosaic AI",
+      "Unity Catalog"
+    ],
+    "tags": [
+      "数据湖仓",
+      "MLOps",
+      "企业数据"
+    ],
+    "monogram": "DB",
+    "brandColor": "#ff3621"
+  },
+  {
+    "id": "scale-ai",
+    "name": "Scale AI",
+    "layer": "L3",
+    "subNiche": "数据与湖仓平台",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2016,
+    "stage": "独角兽",
+    "model": "开发平台/Infra",
+    "website": "https://scale.com",
+    "positioning": "为顶尖大模型实验室与国防/企业提供高质量数据标注、RLHF 偏好数据与模型红队评估。",
+    "moat": "大规模专业领域专家标注网络与后训练数据质量标准。",
+    "products": [
+      "Data Engine",
+      "Scale GenAI Platform",
+      "Evaluation"
+    ],
+    "tags": [
+      "数据标注",
+      "RLHF",
+      "模型评估"
+    ],
+    "monogram": "SC",
+    "brandColor": "#8b5cf6"
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "layer": "L3",
+    "subNiche": "Agent 编排与监控",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2022,
+    "stage": "成长期",
+    "model": "开发平台/Infra",
+    "website": "https://www.langchain.com",
+    "positioning": "最广为人知的 LLM 应用与多智能体工作流编排框架，配套 LangSmith 观测与评估平台。",
+    "moat": "早期生态占位与 LangGraph / LangSmith 的企业级 Agent 运维闭环。",
+    "products": [
+      "LangChain",
+      "LangGraph",
+      "LangSmith"
+    ],
+    "tags": [
+      "Agent 框架",
+      "可观测性",
+      "开源"
+    ],
+    "isOpenSource": true,
+    "monogram": "LC",
+    "brandColor": "#10b981"
+  },
+  {
+    "id": "pinecone",
+    "name": "Pinecone",
+    "layer": "L3",
+    "subNiche": "向量库与部署",
+    "region": "US",
+    "country": "美国",
+    "hq": "New York, NY",
+    "founded": 2019,
+    "stage": "成长期",
+    "model": "开发平台/Infra",
+    "website": "https://www.pinecone.io",
+    "positioning": "云原生全托管向量数据库代表，为企业级 RAG 知识检索提供高并发低延迟长期记忆。",
+    "moat": "Serverless 向量索引架构与企业级 RAG 检索稳定性。",
+    "products": [
+      "Pinecone Serverless",
+      "Integrated Inference"
+    ],
+    "tags": [
+      "向量数据库",
+      "RAG",
+      "企业检索"
+    ],
+    "monogram": "PC",
+    "brandColor": "#0f766e"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "layer": "L3",
+    "subNiche": "向量库与部署",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2015,
+    "stage": "独角兽",
+    "model": "开发平台/Infra",
+    "website": "https://vercel.com",
+    "positioning": "前端与全栈 AI 应用部署平台，通过 AI SDK 与 v0 将 AI 原生应用开发门槛降至最低。",
+    "moat": "Next.js 生态控制力与极致的全球边缘部署体验。",
+    "products": [
+      "Vercel AI SDK",
+      "v0",
+      "Next.js"
+    ],
+    "tags": [
+      "AI SDK",
+      "前端部署",
+      "开发者平台"
+    ],
+    "monogram": "VC",
+    "brandColor": "#64748b"
+  },
+  {
+    "id": "wandb",
+    "name": "Weights & Biases",
+    "layer": "L3",
+    "subNiche": "Agent 编排与监控",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2017,
+    "stage": "独角兽",
+    "model": "开发平台/Infra",
+    "website": "https://wandb.ai",
+    "positioning": "大模型训练实验追踪、模型注册与 LLM 应用评估监控的标准开发工具平台。",
+    "moat": "几乎所有头部 AI 研发团队的日常工作流深度嵌入。",
+    "products": [
+      "W&B Models",
+      "W&B Weave"
+    ],
+    "tags": [
+      "MLOps",
+      "实验追踪",
+      "评估"
+    ],
+    "monogram": "WB",
+    "brandColor": "#f59e0b"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor (Anysphere)",
+    "layer": "L4",
+    "subNiche": "编程与办公 SaaS",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2022,
+    "stage": "独角兽",
+    "model": "AI 原生应用",
+    "website": "https://www.cursor.com",
+    "positioning": "增长最快的 AI 原生代码编辑器，重新定义软件工程师与多模型协作的编程范式。",
+    "moat": "代码库上下文索引、多文件编辑体验与极强开发者口碑自传播。",
+    "products": [
+      "Cursor IDE",
+      "Tab Autocomplete",
+      "Agent Mode"
+    ],
+    "tags": [
+      "AI 编程",
+      "IDE",
+      "高增长 SaaS"
+    ],
+    "monogram": "CU",
+    "brandColor": "#38bdf8"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "layer": "L4",
+    "subNiche": "AI 搜索与助手",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2022,
+    "stage": "独角兽",
+    "model": "AI 原生应用",
+    "website": "https://www.perplexity.ai",
+    "positioning": "以引用溯源和实时网页检索为核心的 AI 答案引擎，挑战传统搜索广告商业模式。",
+    "moat": "实时检索排序引擎、高信任度引用体验与多模型路由调度。",
+    "products": [
+      "Perplexity Search",
+      "Deep Research",
+      "Sonar API"
+    ],
+    "tags": [
+      "AI 搜索",
+      "答案引擎",
+      "RAG"
+    ],
+    "monogram": "PX",
+    "brandColor": "#20808d"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "layer": "L4",
+    "subNiche": "视频与创意生成",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2021,
+    "stage": "成长期",
+    "model": "AI 原生应用",
+    "website": "https://www.midjourney.com",
+    "positioning": "以极高审美质感与精简团队实现数亿美元年营收的 AI 视觉艺术生成标杆。",
+    "moat": "独特的美学调优能力、庞大创作者社区与无外部融资的高效率。",
+    "products": [
+      "Midjourney Web / v7",
+      "Style Reference"
+    ],
+    "tags": [
+      "图像生成",
+      "设计创意",
+      "盈利标杆"
+    ],
+    "monogram": "MJ",
+    "brandColor": "#94a3b8"
+  },
+  {
+    "id": "kling",
+    "name": "Kling AI (Kuaishou)",
+    "nameZh": "快手可灵",
+    "ticker": "1024.HK",
+    "layer": "L4",
+    "subNiche": "视频与创意生成",
+    "region": "CN",
+    "country": "中国",
+    "hq": "北京",
+    "founded": 2024,
+    "stage": "科技巨头",
+    "model": "AI 原生应用",
+    "website": "https://klingai.kuaishou.com",
+    "positioning": "快手推出的全球领先 AI 视频生成平台，在物理规律模拟与长时长运动一致性上表现突出。",
+    "moat": "海量短视频数据积累、视频理解与商业化创作者生态。",
+    "products": [
+      "可灵视频模型",
+      "图生视频",
+      "AI 试衣"
+    ],
+    "tags": [
+      "视频生成",
+      "出海",
+      "内容生态"
+    ],
+    "monogram": "灵",
+    "brandColor": "#f97316"
+  },
+  {
+    "id": "doubao",
+    "name": "Doubao (ByteDance)",
+    "nameZh": "字节豆包",
+    "layer": "L4",
+    "subNiche": "AI 搜索与助手",
+    "region": "CN",
+    "country": "中国",
+    "hq": "北京",
+    "founded": 2023,
+    "stage": "科技巨头",
+    "model": "AI 原生应用",
+    "website": "https://www.doubao.com",
+    "positioning": "中国用户规模领先的 AI 原生超级应用，依托抖音系流量、语音交互与多模态能力快速扩张。",
+    "moat": "字节顶级产品增长与分发能力、实时语音体验与全链路协同。",
+    "products": [
+      "豆包 App",
+      "即梦 AI (Dreamina)",
+      "豆包爱学"
+    ],
+    "tags": [
+      "超级应用",
+      "消费级 AI",
+      "语音交互"
+    ],
+    "monogram": "豆",
+    "brandColor": "#3b82f6"
+  },
+  {
+    "id": "harvey",
+    "name": "Harvey",
+    "layer": "L4",
+    "subNiche": "垂直行业 Agent",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2022,
+    "stage": "独角兽",
+    "model": "AI 原生应用",
+    "website": "https://www.harvey.ai",
+    "positioning": "面向全球顶级律所与企业法务部门的垂直 AI 平台，深度重塑合同审查、尽调与法律研究。",
+    "moat": "头部律所标杆客户壁垒、法律领域微调与安全合规资质。",
+    "products": [
+      "Harvey Assistant",
+      "Vault",
+      "Workflows"
+    ],
+    "tags": [
+      "法律 AI",
+      "垂直 SaaS",
+      "高客单价"
+    ],
+    "monogram": "HV",
+    "brandColor": "#71717a"
+  },
+  {
+    "id": "glean",
+    "name": "Glean",
+    "layer": "L4",
+    "subNiche": "垂直行业 Agent",
+    "region": "US",
+    "country": "美国",
+    "hq": "Palo Alto, CA",
+    "founded": 2019,
+    "stage": "独角兽",
+    "model": "AI 原生应用",
+    "website": "https://www.glean.com",
+    "positioning": "企业级 Work AI 搜索与知识智能平台，打通 Slack、Jira、Drive 等上百个内部 SaaS 权限。",
+    "moat": "企业级细粒度权限图谱与跨应用知识检索准确性。",
+    "products": [
+      "Glean Search",
+      "Glean Assistant",
+      "Agents"
+    ],
+    "tags": [
+      "企业搜索",
+      "Work AI",
+      "权限图谱"
+    ],
+    "monogram": "GL",
+    "brandColor": "#4f46e5"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "layer": "L4",
+    "subNiche": "编程与办公 SaaS",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2013,
+    "stage": "独角兽",
+    "model": "AI 原生应用",
+    "website": "https://www.notion.so",
+    "positioning": "从协作知识库演进为集成 AI 写作、问答与工作流自动化的新一代办公空间。",
+    "moat": "用户高频沉淀的工作文档上下文与极强的模板社区生态。",
+    "products": [
+      "Notion Workspace",
+      "Notion AI",
+      "Notion Calendar"
+    ],
+    "tags": [
+      "办公 SaaS",
+      "知识库",
+      "AI 增购"
+    ],
+    "monogram": "NO",
+    "brandColor": "#52525b"
+  },
+  {
+    "id": "tesla-optimus",
+    "name": "Tesla (FSD & Optimus)",
+    "nameZh": "特斯拉",
+    "ticker": "TSLA",
+    "layer": "L5",
+    "subNiche": "自动驾驶",
+    "region": "US",
+    "country": "美国",
+    "hq": "Austin, TX",
+    "founded": 2003,
+    "stage": "科技巨头",
+    "model": "具身智能/终端",
+    "website": "https://www.tesla.com/AI",
+    "positioning": "全球最大规模物理世界 AI 落地者，用纯视觉端到端神经网络同时驱动自动驾驶与人形机器人。",
+    "moat": "数百万辆车队实时回传的真实世界视频数据、自研车端芯片与大规模制造能力。",
+    "products": [
+      "FSD (端到端)",
+      "Optimus 人形机器人",
+      "Dojo / Cortex"
+    ],
+    "tags": [
+      "自动驾驶",
+      "人形机器人",
+      "端到端"
+    ],
+    "monogram": "TS",
+    "brandColor": "#e82127"
+  },
+  {
+    "id": "waymo",
+    "name": "Waymo",
+    "ticker": "GOOGL",
+    "layer": "L5",
+    "subNiche": "自动驾驶",
+    "region": "US",
+    "country": "美国",
+    "hq": "Mountain View, CA",
+    "founded": 2009,
+    "stage": "科技巨头",
+    "model": "具身智能/终端",
+    "website": "https://waymo.com",
+    "positioning": "全球 L4 级无人驾驶出租车 (Robotaxi) 商业化运营的绝对领跑者，安全里程遥遥领先。",
+    "moat": "多传感器融合安全冗余、长尾场景数据积累与城市级商业牌照运营经验。",
+    "products": [
+      "Waymo Driver",
+      "Waymo One"
+    ],
+    "tags": [
+      "L4 自动驾驶",
+      "Robotaxi",
+      "商业运营"
+    ],
+    "monogram": "WM",
+    "brandColor": "#00a86b"
+  },
+  {
+    "id": "figure",
+    "name": "Figure AI",
+    "layer": "L5",
+    "subNiche": "人形机器人",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Jose, CA",
+    "founded": 2022,
+    "stage": "独角兽",
+    "model": "具身智能/终端",
+    "website": "https://www.figure.ai",
+    "positioning": "聚焦通用双足人形机器人商业化落地的美国明星独角兽，率先切入汽车制造工厂产线。",
+    "moat": "VLA 端到端具身控制模型 Helix 与宝马等工业场景试点数据闭环。",
+    "products": [
+      "Figure 02",
+      "Helix VLA"
+    ],
+    "tags": [
+      "人形机器人",
+      "具身智能",
+      "工业落地"
+    ],
+    "monogram": "FG",
+    "brandColor": "#737373"
+  },
+  {
+    "id": "unitree",
+    "name": "Unitree Robotics",
+    "nameZh": "宇树科技",
+    "layer": "L5",
+    "subNiche": "人形机器人",
+    "region": "CN",
+    "country": "中国",
+    "hq": "杭州",
+    "founded": 2016,
+    "stage": "独角兽",
+    "model": "具身智能/终端",
+    "website": "https://www.unitree.com",
+    "positioning": "全球四足机器人出货量龙头及人形机器人成本控制标杆，受益于中国极致机电供应链。",
+    "moat": "核心电机/减速器自研、极致量产成本优势与全球科研市场高渗透率。",
+    "products": [
+      "Unitree G1",
+      "Unitree H1",
+      "Go2 四足机器人"
+    ],
+    "tags": [
+      "人形机器人",
+      "四足机器人",
+      "供应链优势"
+    ],
+    "monogram": "宇",
+    "brandColor": "#22c55e"
+  },
+  {
+    "id": "physical-intelligence",
+    "name": "Physical Intelligence (π)",
+    "layer": "L5",
+    "subNiche": "机器人大脑",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2024,
+    "stage": "独角兽",
+    "model": "具身智能/终端",
+    "website": "https://www.physicalintelligence.company",
+    "positioning": "致力于打造跨本体、跨任务的通用机器人基础模型，成为具身智能领域的“通用大脑”。",
+    "moat": "顶尖具身学习团队与多形态机器人泛化操作数据。",
+    "products": [
+      "π0 通用机器人模型",
+      "π0-FAST"
+    ],
+    "tags": [
+      "机器人大模型",
+      "VLA",
+      "通用控制"
+    ],
+    "monogram": "π",
+    "brandColor": "#a855f7"
+  },
+  {
+    "id": "apple",
+    "name": "Apple Intelligence",
+    "nameZh": "苹果",
+    "ticker": "AAPL",
+    "layer": "L5",
+    "subNiche": "端侧芯片与终端",
+    "region": "US",
+    "country": "美国",
+    "hq": "Cupertino, CA",
+    "founded": 1976,
+    "stage": "科技巨头",
+    "model": "具身智能/终端",
+    "website": "https://www.apple.com/apple-intelligence",
+    "positioning": "凭借十亿级活跃高端硬件生态与端云协同隐私架构，掌控个人 AI 终端入口的最大玩家。",
+    "moat": "iPhone / Mac 操作系统与自研 Apple Silicon 软硬一体生态闭环。",
+    "products": [
+      "Apple Intelligence",
+      "M4 / A18 Pro",
+      "Private Cloud Compute"
+    ],
+    "tags": [
+      "端侧 AI",
+      "个人终端",
+      "隐私计算"
+    ],
+    "monogram": "AP",
+    "brandColor": "#94a3b8"
+  },
+  {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "nameZh": "高通",
+    "ticker": "QCOM",
+    "layer": "L5",
+    "subNiche": "端侧芯片与终端",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Diego, CA",
+    "founded": 1985,
+    "stage": "上市龙头",
+    "model": "硬件/半导体",
+    "website": "https://www.qualcomm.com",
+    "positioning": "安卓旗舰手机、AI PC 与智能座舱端侧 NPU 芯片核心供应商，推动大模型向边缘端下沉。",
+    "moat": "低功耗 NPU 异构计算架构与移动通信基带专利池。",
+    "products": [
+      "Snapdragon 8 Elite",
+      "Snapdragon X Elite",
+      "AI Hub"
+    ],
+    "tags": [
+      "端侧芯片",
+      "NPU",
+      "AI PC"
+    ],
+    "monogram": "QC",
+    "brandColor": "#3253dc"
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "id": "r1",
+    "source": "asml",
+    "target": "tsmc",
+    "type": "supplies",
+    "label": "EUV 光刻机"
+  },
+  {
+    "id": "r2",
+    "source": "tsmc",
+    "target": "nvidia",
+    "type": "supplies",
+    "label": "先进制程与 CoWoS"
+  },
+  {
+    "id": "r3",
+    "source": "tsmc",
+    "target": "amd",
+    "type": "supplies",
+    "label": "先进制程代工"
+  },
+  {
+    "id": "r4",
+    "source": "tsmc",
+    "target": "apple",
+    "type": "supplies",
+    "label": "M/A 系列芯片代工"
+  },
+  {
+    "id": "r5",
+    "source": "broadcom",
+    "target": "gcp",
+    "type": "supplies",
+    "label": "定制 TPU 设计合作"
+  },
+  {
+    "id": "r6",
+    "source": "nvidia",
+    "target": "aws",
+    "type": "supplies",
+    "label": "GPU 集群供应"
+  },
+  {
+    "id": "r7",
+    "source": "nvidia",
+    "target": "azure",
+    "type": "supplies",
+    "label": "GPU 集群供应"
+  },
+  {
+    "id": "r8",
+    "source": "nvidia",
+    "target": "gcp",
+    "type": "supplies",
+    "label": "GPU 集群供应"
+  },
+  {
+    "id": "r9",
+    "source": "nvidia",
+    "target": "coreweave",
+    "type": "invests",
+    "label": "投资 + 优先供货"
+  },
+  {
+    "id": "r10",
+    "source": "nvidia",
+    "target": "xai",
+    "type": "supplies",
+    "label": "Colossus GPU 集群"
+  },
+  {
+    "id": "r11",
+    "source": "nvidia",
+    "target": "meta-ai",
+    "type": "supplies",
+    "label": "Llama 训练算力"
+  },
+  {
+    "id": "r12",
+    "source": "amd",
+    "target": "azure",
+    "type": "supplies",
+    "label": "MI300X 算力部署"
+  },
+  {
+    "id": "r13",
+    "source": "huawei-ascend",
+    "target": "zhipu",
+    "type": "supplies",
+    "label": "国产智算适配"
+  },
+  {
+    "id": "r14",
+    "source": "nvidia",
+    "target": "tesla-optimus",
+    "type": "supplies",
+    "label": "Cortex 训练集群"
+  },
+  {
+    "id": "r15",
+    "source": "nvidia",
+    "target": "figure",
+    "type": "invests",
+    "label": "战略投资"
+  },
+  {
+    "id": "r16",
+    "source": "nvidia",
+    "target": "unitree",
+    "type": "ecosystem",
+    "label": "Isaac 仿真生态"
+  },
+  {
+    "id": "r17",
+    "source": "azure",
+    "target": "openai",
+    "type": "invests",
+    "label": "战略投资 + 独家云"
+  },
+  {
+    "id": "r18",
+    "source": "aws",
+    "target": "anthropic",
+    "type": "invests",
+    "label": "重金投资 + Bedrock"
+  },
+  {
+    "id": "r19",
+    "source": "gcp",
+    "target": "anthropic",
+    "type": "hosts",
+    "label": "TPU / Vertex 托管"
+  },
+  {
+    "id": "r20",
+    "source": "gcp",
+    "target": "deepmind",
+    "type": "hosts",
+    "label": "自研 TPU 算力底座"
+  },
+  {
+    "id": "r21",
+    "source": "coreweave",
+    "target": "openai",
+    "type": "hosts",
+    "label": "算力集群合作"
+  },
+  {
+    "id": "r22",
+    "source": "coreweave",
+    "target": "mistral",
+    "type": "hosts",
+    "label": "欧洲算力托管"
+  },
+  {
+    "id": "r23",
+    "source": "alibaba-cloud",
+    "target": "qwen",
+    "type": "hosts",
+    "label": "灵骏集群 + 百炼"
+  },
+  {
+    "id": "r24",
+    "source": "alibaba-cloud",
+    "target": "moonshot",
+    "type": "invests",
+    "label": "战略投资"
+  },
+  {
+    "id": "r25",
+    "source": "volcano-engine",
+    "target": "doubao",
+    "type": "hosts",
+    "label": "高并发推理底座"
+  },
+  {
+    "id": "r26",
+    "source": "together-ai",
+    "target": "deepseek",
+    "type": "hosts",
+    "label": "开源模型托管"
+  },
+  {
+    "id": "r27",
+    "source": "together-ai",
+    "target": "meta-ai",
+    "type": "hosts",
+    "label": "Llama 推理服务"
+  },
+  {
+    "id": "r28",
+    "source": "groq",
+    "target": "meta-ai",
+    "type": "hosts",
+    "label": "Llama 极速推理"
+  },
+  {
+    "id": "r29",
+    "source": "scale-ai",
+    "target": "openai",
+    "type": "supplies",
+    "label": "RLHF 与评估数据"
+  },
+  {
+    "id": "r30",
+    "source": "scale-ai",
+    "target": "meta-ai",
+    "type": "supplies",
+    "label": "训练数据工程"
+  },
+  {
+    "id": "r31",
+    "source": "huggingface",
+    "target": "meta-ai",
+    "type": "ecosystem",
+    "label": "Llama 开源分发"
+  },
+  {
+    "id": "r32",
+    "source": "huggingface",
+    "target": "deepseek",
+    "type": "ecosystem",
+    "label": "权重开源托管"
+  },
+  {
+    "id": "r33",
+    "source": "huggingface",
+    "target": "qwen",
+    "type": "ecosystem",
+    "label": "开源模型下载"
+  },
+  {
+    "id": "r34",
+    "source": "huggingface",
+    "target": "mistral",
+    "type": "ecosystem",
+    "label": "开源社区生态"
+  },
+  {
+    "id": "r35",
+    "source": "databricks",
+    "target": "meta-ai",
+    "type": "integrates",
+    "label": "企业微调部署"
+  },
+  {
+    "id": "r36",
+    "source": "wandb",
+    "target": "openai",
+    "type": "supplies",
+    "label": "训练实验追踪"
+  },
+  {
+    "id": "r37",
+    "source": "anthropic",
+    "target": "cursor",
+    "type": "integrates",
+    "label": "核心编程模型 API"
+  },
+  {
+    "id": "r38",
+    "source": "openai",
+    "target": "cursor",
+    "type": "integrates",
+    "label": "多模型代码协作"
+  },
+  {
+    "id": "r39",
+    "source": "openai",
+    "target": "harvey",
+    "type": "invests",
+    "label": "战略投资 + 模型"
+  },
+  {
+    "id": "r40",
+    "source": "openai",
+    "target": "perplexity",
+    "type": "integrates",
+    "label": "答案综合模型"
+  },
+  {
+    "id": "r41",
+    "source": "anthropic",
+    "target": "notion",
+    "type": "integrates",
+    "label": "Notion AI 驱动"
+  },
+  {
+    "id": "r42",
+    "source": "openai",
+    "target": "glean",
+    "type": "integrates",
+    "label": "企业问答模型"
+  },
+  {
+    "id": "r43",
+    "source": "vercel",
+    "target": "openai",
+    "type": "integrates",
+    "label": "AI SDK 原生集成"
+  },
+  {
+    "id": "r44",
+    "source": "langchain",
+    "target": "pinecone",
+    "type": "ecosystem",
+    "label": "RAG 检索生态"
+  },
+  {
+    "id": "r45",
+    "source": "openai",
+    "target": "apple",
+    "type": "integrates",
+    "label": "ChatGPT 系统集成"
+  },
+  {
+    "id": "r46",
+    "source": "deepmind",
+    "target": "waymo",
+    "type": "ecosystem",
+    "label": "同属 Alphabet AI"
+  },
+  {
+    "id": "r47",
+    "source": "openai",
+    "target": "physical-intelligence",
+    "type": "invests",
+    "label": "战略投资"
+  },
+  {
+    "id": "r48",
+    "source": "openai",
+    "target": "anthropic",
+    "type": "competes",
+    "label": "前沿闭源竞争"
+  },
+  {
+    "id": "r49",
+    "source": "openai",
+    "target": "deepmind",
+    "type": "competes",
+    "label": "多模态通用竞争"
+  },
+  {
+    "id": "r50",
+    "source": "nvidia",
+    "target": "amd",
+    "type": "competes",
+    "label": "数据中心 GPU 竞争"
+  },
+  {
+    "id": "r51",
+    "source": "runway",
+    "target": "kling",
+    "type": "competes",
+    "label": "视频生成竞争"
+  },
+  {
+    "id": "r52",
+    "source": "figure",
+    "target": "unitree",
+    "type": "competes",
+    "label": "人形机器人竞争"
+  }
+]

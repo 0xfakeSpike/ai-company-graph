@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Company Graph Company Entry",
+  "description": "Schema for each entry in public/data/companies.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "name",
+      "layer",
+      "subNiche",
+      "region",
+      "country",
+      "hq",
+      "founded",
+      "stage",
+      "model",
+      "website",
+      "positioning",
+      "moat",
+      "products",
+      "tags"
+    ],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "唯一英文 slug ID，例如 openai、nvidia" },
+      "name": { "type": "string", "minLength": 1 },
+      "nameZh": { "type": "string" },
+      "ticker": { "type": "string" },
+      "layer": { "type": "string", "description": "对应 layers.json 中的 layer.id（如 L0–L5）" },
+      "subNiche": { "type": "string", "minLength": 1 },
+      "region": { "type": "string", "description": "对应 layers.json 中的 region.id（如 US/CN/EU/APAC）" },
+      "country": { "type": "string" },
+      "hq": { "type": "string" },
+      "founded": { "type": "integer", "minimum": 1800, "maximum": 2100 },
+      "stage": { "type": "string", "enum": ["科技巨头", "上市龙头", "独角兽", "成长期"] },
+      "model": {
+        "type": "string",
+        "enum": ["硬件/半导体", "云与算力租赁", "闭源模型", "开源模型", "开发平台/Infra", "AI 原生应用", "具身智能/终端"]
+      },
+      "website": { "type": "string", "format": "uri" },
+      "positioning": { "type": "string", "minLength": 1, "description": "一句话生态位定位" },
+      "moat": { "type": "string", "minLength": 1, "description": "核心护城河" },
+      "products": { "type": "array", "items": { "type": "string" } },
+      "tags": { "type": "array", "items": { "type": "string" } },
+      "isOpenSource": { "type": "boolean" },
+      "monogram": { "type": "string", "maxLength": 4 },
+      "brandColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+    }
+  }
+}

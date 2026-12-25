@@ -1,0 +1,96 @@
+{
+  "layers": [
+    {
+      "id": "L5",
+      "code": "L5",
+      "name": "具身智能与终端生态",
+      "shortName": "具身终端",
+      "nameEn": "Embodied AI & Edge",
+      "tagline": "将多模态大模型带入物理世界、机器人与个人终端设备",
+      "subNiches": ["人形机器人", "自动驾驶", "端侧芯片与终端", "机器人大脑"],
+      "accent": "#f97316",
+      "badgeBg": "bg-orange-500/15 text-orange-400 border-orange-500/30",
+      "borderColor": "border-orange-500/40",
+      "barColor": "bg-orange-500"
+    },
+    {
+      "id": "L4",
+      "code": "L4",
+      "name": "AI 原生应用与垂直行业",
+      "shortName": "原生应用",
+      "nameEn": "Applications & Verticals",
+      "tagline": "面向消费者与行业工作流，直接承接商业价值变现的界面层",
+      "subNiches": ["AI 搜索与助手", "视频与创意生成", "编程与办公 SaaS", "垂直行业 Agent"],
+      "accent": "#f43f5e",
+      "badgeBg": "bg-rose-500/15 text-rose-400 border-rose-500/30",
+      "borderColor": "border-rose-500/40",
+      "barColor": "bg-rose-500"
+    },
+    {
+      "id": "L3",
+      "code": "L3",
+      "name": "数据、工具与开发平台",
+      "shortName": "工具平台",
+      "nameEn": "Data, MLOps & DevTools",
+      "tagline": "连接模型与应用的中间层：数据标注、向量检索、推理编排与评估",
+      "subNiches": ["开源与模型托管", "数据与湖仓平台", "Agent 编排与监控", "向量库与部署"],
+      "accent": "#10b981",
+      "badgeBg": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+      "borderColor": "border-emerald-500/40",
+      "barColor": "bg-emerald-500"
+    },
+    {
+      "id": "L2",
+      "code": "L2",
+      "name": "基础大模型层",
+      "shortName": "基础模型",
+      "nameEn": "Foundation Models",
+      "tagline": "通用与多模态智能的核心引擎，生态位的战略制高点",
+      "subNiches": ["前沿闭源通用模型", "开源权重模型", "多模态与音频视频"],
+      "accent": "#8b5cf6",
+      "badgeBg": "bg-violet-500/15 text-violet-400 border-violet-500/30",
+      "borderColor": "border-violet-500/40",
+      "barColor": "bg-violet-500"
+    },
+    {
+      "id": "L1",
+      "code": "L1",
+      "name": "云与 AI 基础设施层",
+      "shortName": "云与算力",
+      "nameEn": "Cloud & AI Infra",
+      "tagline": "大规模 GPU 集群调度、训练/推理托管与高带宽网络云服务",
+      "subNiches": ["超大规模云巨头", "AI 专有算力云", "高速推理服务"],
+      "accent": "#0ea5e9",
+      "badgeBg": "bg-sky-500/15 text-sky-400 border-sky-500/30",
+      "borderColor": "border-sky-500/40",
+      "barColor": "bg-sky-500"
+    },
+    {
+      "id": "L0",
+      "code": "L0",
+      "name": "算力与半导体芯片层",
+      "shortName": "算力芯片",
+      "nameEn": "Compute & Silicon",
+      "tagline": "全球 AI 产业链的物理底座：光刻、代工、GPU、ASIC 与推理芯片",
+      "subNiches": ["GPU 与加速芯片", "定制 ASIC 与网络", "晶圆代工与光刻", "新型推理架构"],
+      "accent": "#f59e0b",
+      "badgeBg": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+      "borderColor": "border-amber-500/40",
+      "barColor": "bg-amber-500"
+    }
+  ],
+  "regions": [
+    { "id": "US", "label": "北美", "flag": "🇺🇸" },
+    { "id": "CN", "label": "中国", "flag": "🇨🇳" },
+    { "id": "EU", "label": "欧洲", "flag": "🇪🇺" },
+    { "id": "APAC", "label": "亚太其他", "flag": "🌏" }
+  ],
+  "relationMetas": {
+    "supplies": { "type": "supplies", "label": "算力/数据供应", "color": "#f59e0b" },
+    "hosts": { "type": "hosts", "label": "云托管与集群", "color": "#0ea5e9" },
+    "invests": { "type": "invests", "label": "战略投资", "color": "#a855f7", "dashed": true },
+    "integrates": { "type": "integrates", "label": "模型/API 集成", "color": "#10b981" },
+    "competes": { "type": "competes", "label": "直接竞争", "color": "#f43f5e", "dashed": true },
+    "ecosystem": { "type": "ecosystem", "label": "开源/生态协同", "color": "#6366f1" }
+  }
+}
