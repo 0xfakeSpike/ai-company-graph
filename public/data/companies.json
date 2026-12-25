@@ -1485,5 +1485,34 @@
     "isOpenSource": true,
     "monogram": "RA",
     "brandColor": "#0ea5e9"
+  },
+  {
+    "id": "vllm",
+    "name": "vLLM",
+    "layer": "L1",
+    "subNiche": "高速推理服务",
+    "region": "US",
+    "country": "美国",
+    "hq": "Berkeley, CA",
+    "founded": 2023,
+    "stage": "成长期",
+    "model": "开源模型",
+    "website": "https://vllm.ai/",
+    "positioning": "源自 UC Berkeley Sky Computing Lab 的全球最主流开源大模型推理与服务引擎，以 PagedAttention 技术大幅提升 GPU 吞吐与显存利用率。",
+    "moat": "PagedAttention 显存分页算法、最广泛的开源模型与异构芯片（NVIDIA/AMD/TPU/Intel）适配生态，已成为企业私有化部署事实标准。",
+    "products": [
+      "vLLM Engine",
+      "PagedAttention",
+      "OpenAI-compatible Server"
+    ],
+    "tags": [
+      "推理引擎",
+      "PagedAttention",
+      "开源标准",
+      "AI Infra"
+    ],
+    "isOpenSource": true,
+    "monogram": "vL",
+    "brandColor": "#f59e0b"
   }
 ]

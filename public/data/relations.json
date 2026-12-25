@@ -383,5 +383,33 @@
     "target": "radixark",
     "type": "invests",
     "label": "战略投资"
+  },
+  {
+    "id": "r56",
+    "source": "vllm",
+    "target": "radixark",
+    "type": "competes",
+    "label": "开源推理引擎竞争 (vs SGLang)"
+  },
+  {
+    "id": "r57",
+    "source": "huggingface",
+    "target": "vllm",
+    "type": "ecosystem",
+    "label": "开源模型默认推理后端"
+  },
+  {
+    "id": "r58",
+    "source": "nvidia",
+    "target": "vllm",
+    "type": "ecosystem",
+    "label": "GPU 算子与生态适配"
+  },
+  {
+    "id": "r59",
+    "source": "amd",
+    "target": "vllm",
+    "type": "ecosystem",
+    "label": "ROCm 开源推理适配"
   }
 ]
