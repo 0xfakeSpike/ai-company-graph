@@ -362,5 +362,26 @@
     "target": "unitree",
     "type": "competes",
     "label": "人形机器人竞争"
+  },
+  {
+    "id": "r53",
+    "source": "nvidia",
+    "target": "radixark",
+    "type": "invests",
+    "label": "NVentures 战略投资"
+  },
+  {
+    "id": "r54",
+    "source": "amd",
+    "target": "radixark",
+    "type": "invests",
+    "label": "战略投资与生态合作"
+  },
+  {
+    "id": "r55",
+    "source": "databricks",
+    "target": "radixark",
+    "type": "invests",
+    "label": "战略投资"
   }
 ]

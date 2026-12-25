@@ -1455,5 +1455,35 @@
     ],
     "monogram": "QC",
     "brandColor": "#3253dc"
+  },
+  {
+    "id": "radixark",
+    "name": "RadixArk",
+    "layer": "L1",
+    "subNiche": "高速推理服务",
+    "region": "US",
+    "country": "美国",
+    "hq": "San Francisco, CA",
+    "founded": 2025,
+    "stage": "成长期",
+    "model": "云与算力租赁",
+    "website": "https://www.radixark.com/",
+    "positioning": "由 SGLang 联合创始人盛英与朱邦华等人创立的 AI Infra 公司，将原本只掌握在少数闭源巨头手里的高性能推理与 RL 后训练基础设施开源化、产品化。",
+    "moat": "SGLang 开源推理引擎与 Miles 大规模强化学习框架生态，获 NVIDIA、AMD、MediaTek、Databricks 战略投资。",
+    "products": [
+      "SGLang",
+      "Miles",
+      "RadixArk 平台"
+    ],
+    "tags": [
+      "AI Infra",
+      "推理引擎",
+      "RL 后训练",
+      "SGLang",
+      "开源"
+    ],
+    "isOpenSource": true,
+    "monogram": "RA",
+    "brandColor": "#0ea5e9"
   }
 ]
